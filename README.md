@@ -1,16 +1,16 @@
-Data scientist in Germany. My work starts with a loosely defined problem and
+I'm a data scientist living in Germany. My work starts with a loosely defined problem and
 real-world data. I work out what to model, agree with the people who will use
 it how it will be judged, build it, and iterate until the results hold up.
 
-Outside working hours I do the same in the open, and run the result in
+On my own tikme I do the same in the open, and run the result in
 production myself. [Vetera Novis](https://veteranovis.org) is a free online
-library of scholastic theology: Latin books printed between 1550 and 1907,
+library of scholastic texts: Latin books printed between the 15th and 20th centuries,
 transcribed, translated and reviewed, with AI models doing the reading and
 people checking it.
 
 #### One problem, start to finish
 
-1. **The problem.** Early Latin print defeats ordinary OCR: two columns, the
+1. **The problem.** Ordinary OCR is just not made to handle this old print: two columns, the
    long ſ, abbreviation marks, notes in the margins, footnotes that run over
    the page. A library that people cite needs the text right.
 2. **What "right" means.**
@@ -37,8 +37,5 @@ people checking it.
    transcriptions are published
    [page by page](https://github.com/julioalonzom/vetera-novis-diplomatic)
    under CC BY 4.0.
-
-The subject here is Latin theology. At work it is business data. The steps
-are the same.
 
 Models and benchmark: [Hugging Face](https://huggingface.co/julioalonzom)
